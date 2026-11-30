@@ -1,0 +1,311 @@
+/* =========================================
+   EAST DAYTRIP - COMMON STYLE
+   GREEN THEME
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+header {
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 50px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+header nav a:hover {
+    color: #2e7d32;
+}
+
+
+/* =========================================
+   MAIN
+   ========================================= */
+
+main {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+}
+
+
+/* =========================================
+   HERO - HOME PAGE
+   ========================================= */
+
+.hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   BUTTON
+   ========================================= */
+
+.button {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #66bb6a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #43a047;
+}
+
+
+/* =========================================
+   PLACES SECTION
+   ========================================= */
+
+.places-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+.places-section h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.places-section h2 {
+    color: #2e7d32;
+}
+
+.intro {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   SEARCH AND FILTER
+   ========================================= */
+
+.search-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto 30px;
+    flex-wrap: wrap;
+}
+
+#searchInput,
+#categoryFilter {
+    width: 300px;
+    height: 45px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: white;
+}
+
+#searchInput:focus,
+#categoryFilter:focus {
+    outline: none;
+    border-color: #66bb6a;
+}
+
+
+/* =========================================
+   PLACES CONTAINER
+   ========================================= */
+
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+/* =========================================
+   PLACE CARD
+   ========================================= */
+
+.place-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.place-card h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.place-card p {
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+
+/* =========================================
+   PLACE IMAGE
+   ========================================= */
+
+.place-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   MAP
+   ========================================= */
+
+#map {
+    width: 100%;
+    height: 550px;
+    margin-top: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================================
+   NO RESULTS
+   ========================================= */
+
+.no-results {
+    display: none;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 20px;
+    }
+
+    header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .places-section {
+        padding: 30px 15px;
+    }
+
+    .places-container {
+        grid-template-columns: 1fr;
+    }
+
+    #searchInput,
+    #categoryFilter {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    #map {
+        height: 450px;
+    }
+}
+
+
+
+/* =========================================
+   ADMIN LOGIN BUTTON - ALL PAGES
+   ========================================= */
+
+header nav a.admin-login-btn {
+    background-color: #8e44ad !important;
+    color: #ffffff !important;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+header nav a.admin-login-btn:hover {
+    background-color: #732d91 !important;
+    color: #ffffff !important;
+}
