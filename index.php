@@ -5,184 +5,223 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>East DayTrip</title>
 
-    <link rel="stylesheet"
-          href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 
     <style>
 
-        /* ==============================
-           HOME PAGE
-           ============================== */
+        /* GENERAL */
+
+        * {
+            box-sizing: border-box;
+        }
 
         body {
             margin: 0;
-            min-height: 100vh;
+            font-family: Arial, sans-serif;
         }
 
 
-        /* ==============================
-           HEADER
-           ============================== */
+        /* HEADER */
 
         header {
             width: 100%;
-            box-sizing: border-box;
-
             display: flex;
-            align-items: center;
             justify-content: space-between;
-
-            padding: 18px 50px;
+            align-items: center;
+            padding: 22px 7%;
         }
-
 
         .logo {
-            font-size: 24px;
+            font-size: 27px;
             font-weight: bold;
-            white-space: nowrap;
         }
 
-
-        nav {
-            display: flex;
-            align-items: center;
-            gap: 25px;
-        }
-
-
-        nav a {
-            text-decoration: none;
-            white-space: nowrap;
-        }
-
-
-        /* ==============================
-           ADMIN LOGIN BUTTON
-           ============================== */
-
-        nav a.admin-login-btn {
-            background-color: #8e44ad !important;
-            color: #ffffff !important;
-
-            padding: 10px 16px;
-
-            border-radius: 6px;
-
-            text-decoration: none;
-
+        .header-tagline {
+            font-size: 14px;
             font-weight: bold;
-
-            display: inline-block;
+            letter-spacing: 2px;
+            padding: 10px 18px;
+            border-radius: 25px;
         }
 
 
-        nav a.admin-login-btn:hover {
-            background-color: #732d91 !important;
-            color: #ffffff !important;
-        }
-
-
-        /* ==============================
-           HERO SECTION
-           ============================== */
-
-        main {
-            width: 100%;
-        }
-
+        /* HERO SECTION */
 
         .hero {
-            min-height: calc(100vh - 80px);
-
+            min-height: 65vh;
             display: flex;
             flex-direction: column;
-
             justify-content: center;
             align-items: center;
-
             text-align: center;
-
             padding: 40px 20px;
-            box-sizing: border-box;
         }
 
+        .welcome-text {
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
 
         .hero h1 {
-            margin: 0 0 20px 0;
+            font-size: 52px;
+            margin: 0 0 20px;
+        }
 
-            font-size: 48px;
+        .hero p {
+            max-width: 750px;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 15px 32px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+        }
+
+        .tagline {
+            margin-top: 30px;
+            font-size: 15px;
+            font-style: italic;
         }
 
 
-        .hero p {
-            max-width: 700px;
+        /* FEATURES SECTION */
 
-            margin: 0 auto 30px auto;
+        .features-section {
+            padding: 40px 7% 60px;
+            text-align: center;
+        }
 
-            font-size: 18px;
+        .features-section h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
 
+        .features-intro {
+            font-size: 16px;
+            margin-bottom: 35px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .feature-card {
+            width: 230px;
+            padding: 25px 20px;
+            border-radius: 12px;
+            background-color: #f5f8f5;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .feature-card h3 {
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
             line-height: 1.7;
         }
 
-
-        /* ==============================
-           EXPLORE BUTTON
-           ============================== */
-
-        .hero .button {
+        .feature-link {
             display: inline-block;
-
-            padding: 12px 24px;
-
+            margin-top: 12px;
+            padding: 10px 18px;
             text-decoration: none;
-
             border-radius: 6px;
-
+            font-size: 14px;
             font-weight: bold;
         }
 
 
-        /* ==============================
-           MOBILE
-           ============================== */
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+
+        /* RESPONSIVE DESIGN */
 
         @media (max-width: 768px) {
 
             header {
-                flex-direction: column;
-
-                gap: 15px;
-
                 padding: 18px 20px;
+                flex-direction: column;
+                gap: 12px;
             }
 
-
-            nav {
-                flex-wrap: wrap;
-
-                justify-content: center;
-
-                gap: 12px 18px;
+            .logo {
+                font-size: 24px;
             }
 
+            .header-tagline {
+                font-size: 12px;
+            }
 
             .hero {
-                min-height: calc(100vh - 150px);
+                min-height: 55vh;
+                padding: 30px 20px;
             }
-
 
             .hero h1 {
                 font-size: 36px;
             }
 
-
             .hero p {
                 font-size: 16px;
+            }
+
+            .features-section {
+                padding: 30px 20px;
+            }
+
+            .features-section h2 {
+                font-size: 25px;
+            }
+
+            .features {
+                gap: 18px;
+            }
+
+            .feature-card {
+                width: 100%;
+                max-width: 320px;
             }
 
         }
@@ -195,85 +234,174 @@
 <body>
 
 
-<!-- ==============================
-     HEADER
-     ============================== -->
+    <!-- HEADER -->
 
-<header>
+    <header>
 
-    <div class="logo">
-        East DayTrip
-    </div>
+        <div class="logo">
+            East DayTrip
+        </div>
 
+        <div class="header-tagline">
+            LOCAL TRAVEL GUIDE
+        </div>
 
-    <nav>
-
-        <a href="index.php">
-            Home
-        </a>
-
-        <a href="pages/places.php">
-            Places
-        </a>
-
-        <a href="pages/map.php">
-            Map
-        </a>
-
-        <a href="pages/dayplanner.php">
-            Day Planner
-        </a>
-
-        <a href="pages/traveltips.php">
-            Travel Tips
-        </a>
-
-        <a href="pages/admin_login.php"
-           class="admin-login-btn">
-            Admin Login
-        </a>
-
-    </nav>
-
-</header>
+    </header>
 
 
-<!-- ==============================
-     MAIN HOME CONTENT
-     ============================== -->
 
-<main>
+    <!-- HERO SECTION -->
 
-    <section class="hero">
+    <main>
 
-        <h1>
-            Explore East DayTrip
-        </h1>
+        <section class="hero">
+
+            <div class="welcome-text">
+                WELCOME TO EAST DAYTRIP
+            </div>
+
+            <h1>
+                Explore East DayTrip
+            </h1>
+
+            <p>
+                Discover beautiful tourist places and create
+                your perfect one-day trip for places within a
+                25 km radius of Kaluwanchikudy.
+            </p>
+
+            <a href="pages/places.php" class="button">
+                Explore Places
+            </a>
+
+            <div class="tagline">
+                Discover the Hidden Beauty Around
+                Kaluwanchikudy in One Day.
+            </div>
+
+        </section>
 
 
-        <p>
-            Discover beautiful tourist places and create
-            your perfect one-day trip for places within a
-            25 km radius of Kaluwanchikudy.
-        </p>
+
+        <!-- FOUR FEATURES SECTION -->
+
+        <section class="features-section">
+
+            <h2>
+                Explore Our Features
+            </h2>
+
+            <p class="features-intro">
+                Everything you need to plan your one-day trip.
+            </p>
 
 
-        <a href="pages/places.php"
-           class="button">
-
-            Explore Places
-
-        </a>
+            <div class="features">
 
 
-        <p>
-            “Discover the Hidden Beauty Around Kaluwanchikudy in One Day.”
-        </p>
+                <!-- CARD 1: DISCOVER PLACES -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        📍
+                    </div>
+
+                    <h3>
+                        Discover Places
+                    </h3>
+
+                    <p>
+                        Explore beautiful local tourist attractions
+                        around Kaluwanchikudy.
+                    </p>
+
+                </div>
 
 
-    </section>
 
-</main>
+                <!-- CARD 2: EXPLORE THE MAP -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        🗺️
+                    </div>
+
+                    <h3>
+                        Explore the Map
+                    </h3>
+
+                    <p>
+                        View tourist places and their locations
+                        on the interactive map.
+                    </p>
+
+                </div>
+
+
+
+                <!-- CARD 3: PLAN YOUR DAY -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        📅
+                    </div>
+
+                    <h3>
+                        Plan Your Day
+                    </h3>
+
+                    <p>
+                        Create your own one-day tourist visit plan
+                        with selected places.
+                    </p>
+
+                </div>
+
+
+
+                <!-- CARD 4: TRAVEL TIPS -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        💡
+                    </div>
+
+                    <h3>
+                        Travel Tips
+                    </h3>
+
+                    <p>
+                        Get useful travel tips and safety guidelines
+                        for a better travel experience.
+                    </p>
+
+                   
+
+                </div>
+
+
+            </div>
+
+        </section>
+        
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 East DayTrip.
+        Discover Local Beauty.
+
+    </footer>
 
 
 </body>
